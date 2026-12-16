@@ -8,6 +8,6 @@
     "build": "style-dictionary build --config style-dictionary.config.js"
   },
   "devDependencies": {
-    "style-dictionary": "^5.4.4"
+    "style-dictionary": "^5.8.1"
   }
 }
